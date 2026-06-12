@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-06-12 23:32",
+        "amount": 50000.0,
+        "category": "shopping",
+        "description": "half bag rice"
+    },
+    {
+        "date": "2026-06-12 23:32",
+        "amount": 3000.0,
+        "category": "snacks",
+        "description": "sweets"
+    }
+]
